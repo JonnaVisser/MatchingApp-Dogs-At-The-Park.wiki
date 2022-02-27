@@ -1,7 +1,7 @@
 ## Concept
 * [Ideas & Concept](https://github.com/cmda-bt/pt-course-20-21/wiki/concept)
 * [Job Stories](story.md)
-* [Requirements](https://github.com/cmda-bt/pt-course-20-21/wiki/requirements)
+* [Requirements](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/requirements)
 * [Interface](https://github.com/cmda-bt/pt-course-20-21/wiki/interface)
 * [Design & Styling](https://github.com/cmda-bt/pt-course-20-21/wiki/design)
 
