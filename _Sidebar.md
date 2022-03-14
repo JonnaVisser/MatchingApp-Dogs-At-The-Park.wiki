@@ -3,7 +3,8 @@
 * [Job Stories](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/story)
 * [Requirements](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/requirements)
 * [Interface](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/interface)
-* [Design & Styling](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/design)
+* [Designschets: high-fidelity](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/designschets)
+* [Design: HTML en CSS] (https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/design)
 
 ## Configuration
 * [Version Control](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/git)
