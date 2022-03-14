@@ -8,19 +8,13 @@
 
 ## Configuration
 * [Version Control](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/git)
-* [Text Editor](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/editor)
-* [Command Line](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/cli)
-* [Coding standards](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/standards)
-* [Linters](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/linters)
-* [Deployment](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/deployment)
+* [Liters](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/linters)
 ## Server-side
 * [Templating engine](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/templating)
-* [Database structure](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/database)
-## Client-side
-* [JavaScript concepts](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/javascript)
-* [Component](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/component)
 
-## Meta 
+## Client-side
+
+## Notes 
 * [Feedback](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/feedback)
-* [Progress](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/progress)
+* [Command Line Interface Notes](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/cli)
 * [Resources](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/resources)
