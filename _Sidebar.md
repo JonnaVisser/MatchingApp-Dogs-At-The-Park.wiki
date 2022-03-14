@@ -15,6 +15,5 @@
 ## Client-side
 
 ## Notes 
-* [Feedback](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/feedback)
 * [Command Line Interface Notes](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/cli)
 * [Resources](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/resources)
