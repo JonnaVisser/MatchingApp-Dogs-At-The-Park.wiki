@@ -6,6 +6,3 @@
 <a href="https://raddy.dev/blog/nodejs-setup-with-html-css-js-ejs/">
 <a href="https://www.youtube.com/watch?v=A01KtJTv1oc&ab_channel=Raddy">
 <a href="https://www.youtube.com/watch?v=VM-2xSaDxJc&ab_channel=NoobCoder">
-<a href="https://www.alt-codes.net/animal-symbols.php">
-<a href="https://www.alt-codes.net/animal-symbols.php">
-<a href="https://www.alt-codes.net/animal-symbols.php">
