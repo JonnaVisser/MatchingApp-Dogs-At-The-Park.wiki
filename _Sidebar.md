@@ -4,17 +4,6 @@
 * [Terminal](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/terminal)
 * [Concept](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/concept)
 ### Back-end
-* [Designschets: high-fidelity](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/designschets)
-* [Design: HTML en CSS](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/design)
+* [Package](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/package)
+* [Serve](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/serve)
 ### Front-end
-## Configuration
-* [Version Control](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/git)
-* [Liters](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/linters)
-## Server-side
-* [Templating engine](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/templating)
-
-## Client-side
-
-## Notes 
-* [Command Line Interface Notes](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/cli)
-* [Resources](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/resources)
