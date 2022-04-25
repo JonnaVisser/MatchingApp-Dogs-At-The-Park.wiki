@@ -5,16 +5,16 @@ Version control is a system that records changes to a file or set files over tim
 
 ### Local Version Control System.
 A local version control system is a local database located on your computer, in which every file change is stored as a patch. Every patch set contains only the changes made to the file since its last version. With this kind of system, it’s hard to work in a team because everything is stored locally.
-<img src="/Photos/local-version-control.png">
+<img src="./Photos/local-version-control.png">
 
 ### Centralized Version Control System.
 A centralized version control system has a single server that contains all the file versions. This enables multiple clients to simultaneously access files on the server, pull them to their local computer or push them onto the server from their local computer. This way, everyone usually knows what everyone else on the project is doing. Administrators have control over who can do what. This allows for easy collaboration with other developers. The issue with this structure is that everything is stored on the centralized server. If something were to happen to that server, nobody can save their versioned changes, pull files of collaborate at all. 
-<img src="/Photos/centralized.png">
+<img src="./Photos/centralized.png">
 
 ### Distributed Version Control System.
 With distributed version control systems, clients don’t just check out the latest snapshot of the files from the server, they fully mirror the repository, including its full history. Everyone collaborating on a project owns a local copy of the whole project and owns their own local database with their own complete history. With this model, if the server becomes unavailable or dies, any of the client repositories can send a copy of the project's version to any other client or back onto the server when it becomes available. It is enough that one client contains a correct copy which can then easily be further distributed.
 **Git is the most well-known example of distributed version control systems.**
-<img src="/Photos/distributed.png">
+<img src="./Photos/distributed.png">
 
 #### Resources
 * https://serengetitech.com/tech/introduction-to-git-and-types-of-version-control-systems/
@@ -31,7 +31,7 @@ Git has three main states that your files can reside in: modified, staged, and c
 * Modified means that you have changed the file but have not committed it to your database yet.
 * Staged means that you have marked a modified file in its current version to go into your next commit snapshot.
 * Committed means that the data is safely stored in your local database. 
-<img src="/Photos/git.png">
+<img src="./Photos/git.png">
 
 #### Resources
 * https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F 
