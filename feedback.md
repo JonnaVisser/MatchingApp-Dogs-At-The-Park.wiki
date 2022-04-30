@@ -7,7 +7,7 @@
 <img src="./Photos/old%20wiki.jpg">
 
 #### New wiki
-<img src="./Photos/new-wireflow-part-2.jpg">
+<img src="./Photos/new-wiki.jpg">
 
 #### Old wireflow
 <img src="./Photos/wireflow%20complete.jpg">
