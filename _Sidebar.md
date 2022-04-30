@@ -1,9 +1,17 @@
-## Week 1
-### Project Tech
-* [Octocat](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/octocat)
+## Concept
+* [Brainstorming](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/brainstorming)
+* [Job Stories](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/jobstories)
+* [Requirements list](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/requirementslist)
+* [Target audience](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/targetaudience)
+* [Wireflow](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/wireflow)
+## Configuration
+* [Version Control](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/versioncontrol)
+* [Git](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/git)
+* [GitHub](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/github)
 * [Terminal](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/terminal)
-* [Concept](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/concept)
-### Back-end
-* [Package](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/package)
-* [Serve](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/serve)
-### Front-end
+## Server-side
+* [NPM and basic server](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/npmandserver)
+## Client-side
+
+## Meta
+* [Feedback](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/feedback)
