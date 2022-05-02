@@ -12,6 +12,6 @@
 ## Server-side
 * [NPM and basic server](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/npmandserver)
 ## Client-side
-
+* [Progressive Enhancement](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/progressiveenhancement)
 ## Meta
 * [Feedback](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/feedback)
