@@ -4,6 +4,8 @@
 * [Requirements list](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/requirementslist)
 * [Target audience](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/targetaudience)
 * [Wireflow](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/wireflow)
+* [High-fidelity](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/highfidelity)
+* [Building](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/building)
 ## Configuration
 * [Version Control](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/versioncontrol)
 * [Git](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/git)
