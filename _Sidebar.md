@@ -9,6 +9,7 @@
 * [Git](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/git)
 * [GitHub](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/github)
 * [Terminal](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/terminal)
+* [Markdown](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/markdown)
 ## Server-side
 * [NPM and basic server](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/npmandserver)
 ## Client-side
