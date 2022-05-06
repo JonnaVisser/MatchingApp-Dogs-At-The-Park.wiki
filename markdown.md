@@ -65,3 +65,5 @@ Var x = 100;
 +  var y = 300;
 ```
 
+#### Resources
+* https://www.youtube.com/watch?v=Je5w18nn-e8&list=PLu8EoSxDXHP7v7K5nZSMo9XWidbJ_Bns3&index=1&ab_channel=WesBos
