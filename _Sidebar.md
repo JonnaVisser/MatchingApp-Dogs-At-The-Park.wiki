@@ -13,11 +13,12 @@
 * [Terminal](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/terminal)
 * [Markdown](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/markdown)
 * [linters](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/linters)
+* [Heroku](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/heroku)
 ## Server-side
 * [NPM and basic server](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/npmandserver)
 * [The Server](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/theserver)
 * [Templating](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/templating)
-* [Heroku](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/heroku)
+
 ## Client-side
 * [Progressive Enhancement](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/progressiveenhancement)
 ## Meta
