@@ -17,6 +17,7 @@
 * [NPM and basic server](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/npmandserver)
 * [The Server](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/theserver)
 * [Templating](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/templating)
+* [Heroku](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/heroku)
 ## Client-side
 * [Progressive Enhancement](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/progressiveenhancement)
 ## Meta
