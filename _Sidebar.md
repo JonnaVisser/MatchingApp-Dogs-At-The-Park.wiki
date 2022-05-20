@@ -12,6 +12,7 @@
 * [GitHub](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/github)
 * [Terminal](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/terminal)
 * [Markdown](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/markdown)
+* [linters](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/linters)
 ## Server-side
 * [NPM and basic server](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/npmandserver)
 * [The Server](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/theserver)
