@@ -6,3 +6,5 @@
 * https://raddy.dev/blog/nodejs-setup-with-html-css-js-ejs/
 * https://www.youtube.com/watch?v=A01KtJTv1oc&ab_channel=Raddy
 * https://www.youtube.com/watch?v=VM-2xSaDxJc&ab_channel=NoobCoder
+* https://www.raddy.dev/blog/nodejs-express-layouts-and-partials/
+* https://eslint.org/

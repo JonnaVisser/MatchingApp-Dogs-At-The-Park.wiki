@@ -1,9 +1,17 @@
 # Linters
-Linting is een tool die helpt om errors in je code te vinden. De errors kunnen met de code en de stijl te maken hebben. Het doel is om betere code te schrijven en bugs tegen te gaan. Als gebruiker kan je veel gebruikte configuraties downloaden of je kan het zelf schrijven of verander de gedownloade versie hier en daar. 
+Linting is a tool that helps you find errors in your code. The errors may have to do with the code and the style. The goal is to write better code and prevent bugs. As a user you can download frequently used configurations or you can write it yourself or change the downloaded version here and there.
 
-Jij schrijft je eigen regels voor je code. Met linting kan je deze regels toevoegen. Zo kan je bepalen bijvoorbeeld dat je overal met een hoofdletter begint. Als je dit dan niet doet dan krijg je een error. 
+You write your own rules for your code. With linting you can add these lines. For example, you can determine that you start with a capital letter everywhere. If you don't do this you will get an error.
 
-Ik ben begonnen met het kijken van de twee youtube video’s die bij deze stof horen. Tijdens deze video’s heb ik sommige onderdelen al proberen mee te doen. Ik ben na het kijken van de video’s naar eslint gegaan en heb hier de getting started gevolgd dit was makkelijk te volgen. Ik heb ervoor gekozen om met de populaire styleguide van airbnb verder te gaan. Dit zag ik ook in de video voorbij komen. Dat is dan voor mij een het start punt. Ik kan later altijd nog meer regels toevoegen. 
+I started watching the two youtube videos associated with this fabric. During these videos I have already tried to participate in some parts. After watching the videos I went to eslint and followed the getting started here which was easy to follow. I chose to continue with airbnb's popular style guide. I also saw this in the video. That is the starting point for me. I can always add more lines later.
 
-## Conclusie
-Het opzetten van eslint was prima te doen. Alleen het bedenken van de regels die het beste bij mijn project passen vind ik nog lastig te bepalen. Ook de vragen bij de getting started guide was voor mij een beetje onduidelijk. Graag zou ik verder willen kijken naar de regels die ik kan toevoegen later. Ik ben blij met de basis die er nu staat. Ik denk alleen dat dit vooral handig is als je meer in details je regels kan toevoegen en dit goed onder de knie hebt.  
+
+
+## Conclusion
+Setting up eslint was easy to do. I still find it difficult to determine the rules that best suit my project. The questions in the getting started guide were also a bit unclear to me. I would like to look further at the rules that I can add later. I am happy with the base that is there now. I only think this is especially useful if you can add your rules in more detail and have mastered this well.
+
+
+
+#### Resources
+* https://eslint.org/
+* https://www.youtube.com/watch?v=clzTwZgMlqE&ab_channel=TheCodingTrain
