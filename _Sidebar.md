@@ -2,7 +2,7 @@
 * [Brainstorming](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/brainstorming)
 * [Job Stories](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/jobstories)
 * [Requirements list](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/requirementslist)
-* [Target audience & Research](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/targetaudience)
+* [:dart:Target audience & Research](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/targetaudience)
 * [Wireflow](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/wireflow)
 * [High-fidelity](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/highfidelity)
 * [Building](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/building)
