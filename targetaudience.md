@@ -8,6 +8,7 @@ Most of the apps that are available for dogowners are just fun apps te make pict
 
 ### DogCha!
 DogCha! is a social media platform like Facebook or Instagram, but this one is only for dogs. In DogCha! you create a profile and add your dogs to that profile, you can add photos and locations and meet new friends. DogCha! is really similair to my idea, the big difference is that DogCha! more a social media platform is. So you have followers/friends on DogCha! and you have a wall where you can see all the content that your friends are posting. If I look at the location aspect in this app you have the option to add places who are interesting for dog owners and you can also rate places. 
+<img src="./Photos/Dogcha.jpg">
 
 ### Conclusion
 So DogCha! is similar to my concept but I will focus on finding dog owners in the park and meet them in real life, where DogCha! focus is to have some kind of social media platform for dow owners.
