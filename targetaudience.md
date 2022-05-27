@@ -13,7 +13,7 @@ DogCha! is a social media platform like Facebook or Instagram, but this one is o
 ### Conclusion
 So DogCha! is similar to my concept but I will focus on finding dog owners in the park and meet them in real life, where DogCha! focus is to have some kind of social media platform for dow owners.
 
----
+===
 
 #### Resources
 * https://www.dogcha.com/
