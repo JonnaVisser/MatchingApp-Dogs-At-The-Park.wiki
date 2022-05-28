@@ -51,7 +51,7 @@ document.querySelector('#map').classList.remove('hidden');
 * https://developer.mozilla.org/en-US/docs/Web/API/Element/classList
 * https://developer.mozilla.org/en-US/docs/Web/CSS/display
 * https://www.javatpoint.com/javascript-classlist
-* 
+  
 
 
 
