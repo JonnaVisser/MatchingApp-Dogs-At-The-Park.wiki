@@ -7,7 +7,10 @@ The web API that I used is the Geolocation API. The Geolocation API allows the u
 ### So, the client gets a pop-up with the question if he or she wants to share there location
 <img src="./Photos/geolocation-part1.jpg">
 
-### When the client block the previous question, he or she will get this pop-up:
+### When the client allow to share their location than they will see a marker on the map at their location. 
+<img src="./Photos/geolocation-allow.jpg">
+
+### When the client block to share their location, he or she will get this pop-up:
 <img src="./Photos/geolocation-block.jpg">
 
 #### Resources
