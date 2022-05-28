@@ -7,8 +7,9 @@ In my feature I will focus on location. That's why I choosed to do a map as a pr
 
 
 ## Dropdown Menu
-<img src="./Photos/javascript-off.jpg">
-When Javascript is not working the client will see this dropdown menu with the parks.
+### When Javascript is not working the client will see this dropdown menu with the parks.
+
+<img src="./Photos/javascript-off.jpg" width="500">
 
 ## The Code
 To make it happen that the map is visible when Javascript is working and that te dropdown is visible when Javascript is not working I used the following code:
