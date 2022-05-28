@@ -21,5 +21,6 @@
 
 ## Client-side
 * [Progressive Enhancement](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/progressiveenhancement)
+* [API](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/api)
 ## Meta
 * [Feedback](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/feedback)
