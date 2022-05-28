@@ -2,7 +2,7 @@
 In my feature I will focus on location. That's why I choosed to do a map as a progressive enhancement. So, if Javascript is working the client will see a map where it's possible to go to one of the parks, where you can find dog buddies. If Javascript is not working the client can still go to one of the parks with the dog buddies, but the client will then not see the map but just a dropdown menu with the park. 
 
 ## The map
-So, if Javascript is working the client will see this map. 
+### So, if Javascript is working the client will see this map. 
 <img src="./Photos/javascript-on.jpg" width="500">
 
 
