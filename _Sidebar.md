@@ -6,6 +6,7 @@
 * [Wireflow :pencil:](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/wireflow)
 * [High-fidelity](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/highfidelity)
 * [Building](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/building)
+  
 ## Configuration
 * [Version Control](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/versioncontrol)
 * [Git](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/git)
@@ -14,13 +15,15 @@
 * [Markdown](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/markdown)
 * [linters](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/linters)
 * [Heroku](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/heroku)
+  
 ## Server-side
 * [NPM and basic server](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/npmandserver)
 * [The Server](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/theserver)
-* [Templating](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/templating)
+* [Templating   :paperclips:](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/templating)
 
 ## Client-side
 * [Progressive Enhancement   :sparkling_heart:](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/progressiveenhancement)
 * [API  :world_map:](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/api)
+  
 ## Meta
 * [Feedback](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/feedback)
