@@ -47,10 +47,21 @@ For my Public API I decided to use Leaflet. With this API I can make a map. Leaf
 <img src="./Photos/geolocation-allow.jpg">
 
 ### The Code
-First I put the coordinates from Amsterdam with the zoom level 
+#### HTML
+After I put the stylesheet and the script from leaflet in my head section, I put a <div> in my index.ejs on the place where I want my map. 
+```html
+<li>
+    <div id="map" class="hidden" style="height:480px;"></div>
+</li>
+```
+#### Javascript
+*Find all the JS code for the map here: [map.js](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/blob/main/public/js/map.js)*
+I started to follow the starting guid on Leaflet and with this starting guid it was really easy to set up my map. The code here sets the map like the started guide told me to do. I set some coordinates for my map and put a zoom level. I also needed a acces token from mapbox to have the actuall map. `userCoords` is something I will use in my functions. 
 ```js
-    var map = L.map('map').setView([52.336300948670285, 4.883351168595792], 13);
-    L.tileLayer('https://api.mapbox.com/styles/v1/{id}/tiles/{z}/{x}/{y}?access_token={accessToken}', {
+var userCoords = [52.336300948670285, 4.883351168595792];
+var map = L.map('map').setView(userCoords, 13);
+L.tileLayer('https://api.mapbox.com/styles/v1/{id}/tiles/{z}/{x}/{y}?access_token={accessToken}',
+    {
         attribution: 'Map data &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors, Imagery © <a href="https://www.mapbox.com/">Mapbox</a>',
         maxZoom: 18,
         id: 'mapbox/streets-v11',
@@ -58,18 +69,37 @@ First I put the coordinates from Amsterdam with the zoom level
         zoomOffset: -1,
         accessToken: 'sk.eyJ1Ijoiam9ubmEtdmlzc2VyIiwiYSI6ImNsM2hocG01bjFieHIzZXBya3ZyZGlzdHIifQ.JufH8HEp6qLJANvF9gsg-A'
     }).addTo(map);
-    navigator.geolocation.getCurrentPosition((position)=>
-    {
-        var coords = [position.coords.latitude, position.coords.longitude];
-        setTimeout(() => {
-            map.invalidateSize(true);
-            map.setView(coords, 15);
-            L.marker(coords).addTo(map);
-        }, 500);// this can potentially still not re-draw the map is the page load is too slow. It'd be better to hook this into some "dom completely loaded event" or something. But most of the time, this should work just
-    }, (err) => { alert("You've denied access to your location. Don't worry, that's ok! ;) just choose a park to find dog buddies :)"); })
+```
 
-    /****VONDELPARK****/
-    var polygon = L.polygon([
+In my web API I already mentioned two functions. the `redrawMap` function and the `disableMap` function. If the client answer my web API, so to share their location or not, one of this function wil fire. If the client allows to share their location the function `redrawMap` will be triggered. In this function the map will load again with a timeout with `setTimeout` set on 300ms. The location of the client will add in this function to the map with a marker and the map will show this place where the marker is placed. If the client blocks to share their location the `disableMap` function will be triggered. This function will delete the map and add the dropdown menu. This is the same as in my Progressive Enhancement. This function has also a timeout for 300ms. This timeouts make sure the page will load on the right way no matter how fast the page will load. 
+```js
+function redrawMap()
+{
+    console.log("redrawing map");
+    setTimeout(() =>
+    {
+        map.invalidateSize(true);
+        map.setView(userCoords, 15);
+        L.marker(userCoords).addTo(map);
+    }, 300);
+}
+
+function disableMap()
+{
+    console.log("removing map");
+    setTimeout(() =>
+    {
+        map.setView(userCoords, 13);
+        document.querySelector('#dropdown').classList.remove('hidden');
+        document.querySelector('#map').classList.remove('hidden');
+        document.querySelector('#map').classList.add('hidden');
+    }, 300);
+}
+```
+
+So at last I had to make polygons around the parks where the client can find dog buddies. with `polygon.bindPopup("Ga naar Vondelpark")` I made a pop-up for every park. The pop-ups wil appear when the client click on the park. With the code `.addEventListener('click', e =>{window.location.href` I made it possible to click on the parks and go to the right page with dog buddies. 
+```js
+var polygon = L.polygon([
     [52.35636188129635, 4.854871821755217],
     [52.360101380791214, 4.8698913052360275],
     [52.35996929922463, 4.870050135716776],
@@ -120,13 +150,14 @@ First I put the coordinates from Amsterdam with the zoom level
     [52.35449419316263, 4.856330825598704],
     [52.354592486499925, 4.855606629173169],
     [52.35640998111026, 4.854812663037852],
-    ]).addTo(map);
-    polygon.bindPopup("Ga naar Vondelpark")
-    .addEventListener('click', e => {
+]).addTo(map);
+polygon.bindPopup("Ga naar Vondelpark")
+    .addEventListener('click', e =>
+    {
         window.location.href = `${window.location.origin}/overzicht?park=Vondelpark`
     });
-    /****OOSTERPARK****/
-    var polygon = L.polygon([
+/****OOSTERPARK****/
+var polygon = L.polygon([
     [52.36053591833311, 4.91589796022504],
     [52.36076507495321, 4.916971571177306],
     [52.360166719056494, 4.917370266506666],
@@ -149,14 +180,15 @@ First I put the coordinates from Amsterdam with the zoom level
     [52.35828517527117, 4.917372693341639],
     [52.35912418503151, 4.916823221698602],
     [52.3595475008343, 4.916552213106264],
-    [52.36053097827726, 4.915903355997164],                    
-    ]).addTo(map);
-    polygon.bindPopup("Ga naar Oosterpark")
-    .addEventListener('click', e => {
+    [52.36053097827726, 4.915903355997164],
+]).addTo(map);
+polygon.bindPopup("Ga naar Oosterpark")
+    .addEventListener('click', e =>
+    {
         window.location.href = `${window.location.origin}/overzicht?park=Oosterpark`
     });
-     /****WESTERPARK****/
-    var polygon = L.polygon([
+/****WESTERPARK****/
+var polygon = L.polygon([
     [52.388550265219756, 4.847348328843289],
     [52.38866601573259, 4.850071858387191],
     [52.38887899588321, 4.850504285083578],
@@ -194,9 +226,10 @@ First I put the coordinates from Amsterdam with the zoom level
     [52.38635423483718, 4.84774607767181],
     [52.386613725940144, 4.847398216364156],
     [52.38855480582557, 4.847348521891699],
-    ]).addTo(map);
-    polygon.bindPopup("Ga naar Westerpark")
-    .addEventListener('click', e => {
+]).addTo(map);
+polygon.bindPopup("Ga naar Westerpark")
+    .addEventListener('click', e =>
+    {
         window.location.href = `${window.location.origin}/overzicht?park=Westerpark`
     });
 ```
@@ -209,3 +242,4 @@ First I put the coordinates from Amsterdam with the zoom level
 * https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Client-side_web_APIs/Introduction
 * https://github.com/public-apis/public-apis
 * https://leafletjs.com/examples/quick-start/
+* https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener
