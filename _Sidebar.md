@@ -20,7 +20,7 @@
 * [NPM and basic server](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/npmandserver)
 * [The Server](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/theserver)
 * [Templating   :paperclips:](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/templating)
-* [Database Structure](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/database)
+* [Database Structure   	:floppy_disk:](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/database)
 
 ## Client-side
 * [Progressive Enhancement   :sparkling_heart:](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/progressiveenhancement)
