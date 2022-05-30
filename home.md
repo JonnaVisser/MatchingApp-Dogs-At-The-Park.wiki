@@ -1,4 +1,5 @@
-:wave:	:wave:	:wave:
+# :wave:  :wave:	:wave:
+
 In this wiki you will find my documentation for this project where I made a feature for the matchin app "Dogs at the park". This matching app is designed for dog owners who wants to find dog buddies in the park.
 in the sidebar on the right you can easy navigate to my proces.
 
