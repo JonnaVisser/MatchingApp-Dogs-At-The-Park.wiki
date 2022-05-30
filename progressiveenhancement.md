@@ -1,5 +1,5 @@
 # Progressive enhancement
-In my feature I will focus on location. That's why I choosed to do a map as a progressive enhancement. So, if Javascript is working the client will see a map where it's possible to go to one of the parks, where you can find dog buddies. If Javascript is not working the client can still go to one of the parks with the dog buddies, but the client will then not see the map but just a dropdown menu with the park. 
+In my feature I will focus on location. That's why I choosed to do a map as a progressive enhancement. So, if Javascript is working and  the client allows acces to his/her location they will see a map where it's possible to go to one of the parks, where you can find dog buddies. If Javascript is not working the client can still go to one of the parks with the dog buddies, but the client will then not see the map but just a dropdown menu with the parks. 
 
 ## The map
 ### So, if Javascript is working the client will see this map. 
@@ -37,11 +37,23 @@ The class hidden gets a display: none. With display none the display of an eleme
 ```
 ### Javascript
 In Javascript I use a document.querySelector with the ID's i put earlier in HTML. After that I put a classlist element that add or remove the CSS class element "hidden". 
+When I started to write this code I start with `window.onload`. But with this code it was not able to load te map correctly because I needed te functions to wait on eachother so the map had time to load after the other function were ready. With te last two rules of code I make sure that the function only run once. So with `document.removeEventListener("readystatechange", enableMap);` I make sure there is not already the same function and remove everything so i can add the function again with `document.addEventListener("readystatechange", enableMap);`. 
 ```js
-window.onload = function (event) {
-document.querySelector('#dropdown').classList.add('hidden');
-document.querySelector('#map').classList.remove('hidden');
+function enableMap()
+{
+    if (document.readyState == "complete")
+    {
+        console.log("Switching on map on readystate complete");
+        document.querySelector('#dropdown').classList.add('hidden');
+        document.querySelector('#map').classList.remove('hidden');
+    }
+    else
+    {
+        console.log("waiting for document to be ready before switching on the map");
+    }
 }
+document.removeEventListener("readystatechange", enableMap);
+document.addEventListener("readystatechange", enableMap);
 ```
 
 ---
@@ -51,6 +63,8 @@ document.querySelector('#map').classList.remove('hidden');
 * https://developer.mozilla.org/en-US/docs/Web/API/Element/classList
 * https://developer.mozilla.org/en-US/docs/Web/CSS/display
 * https://www.javatpoint.com/javascript-classlist
+* https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/removeEventListener
+* https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener
   
 
 
