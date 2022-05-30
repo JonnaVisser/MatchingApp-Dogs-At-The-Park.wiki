@@ -37,7 +37,7 @@ The class hidden gets a display: none. With display none the display of an eleme
 ```
 ### Javascript
 In Javascript I use a document.querySelector with the ID's i put earlier in HTML. After that I put a classlist element that add or remove the CSS class element "hidden". 
-When I started to write this code I start with `window.onload`. But with this code it was not able to load te map correctly because I needed te functions to wait on eachother so the map had time to load after the other function were ready. With te last two rules of code I make sure that the function only run once. So with `document.removeEventListener("readystatechange", enableMap);` I make sure there is not already the same function and remove everything so i can add the function again with `document.addEventListener("readystatechange", enableMap);`. 
+When I started to write this code I start with `window.onload`. But with this code it was not able to load te map correctly because I needed te functions to wait on eachother so the map had time to load after the other function were ready. With te last two rules of code I make sure that the event only run once. So with `document.removeEventListener("readystatechange", enableMap);` I make sure there is not already the same event and remove everything so i can add the event again with `document.addEventListener("readystatechange", enableMap);`. 
 ```js
 function enableMap()
 {
