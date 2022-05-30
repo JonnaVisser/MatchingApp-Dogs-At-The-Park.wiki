@@ -35,10 +35,10 @@ window.removeEventListener("load", getUserLocationAndSetMap)
 window.addEventListener("load", getUserLocationAndSetMap)
 ```
 ## The Public API
-For my Public API I decided to use Leaflet. With this API I can make a map. Leaflet is a open-source Javascript library for mobile-friendly interactive maps. Leaflet was very easy to use. I started to do the getting started guide that you can find on their website. With that I made the map on my web application. In this proces you also need mapbox for an acces token. 
+For my Public API I decided to use Leaflet. With this API I can make a map. Leaflet is a open-source Javascript library for mobile-friendly interactive maps. Leaflet was very easy to use. I started to do the getting started guide that you can find on their website. With that I made the map on my web application. In this proces you also need mapbox for an acces token. The most difficult part from the process was that the map had to load the right way. I had to make sure that every event was in the right order so that everyting could load the right way. 
 
 ### So, this is the map I made with leaflet and mapbox:
-<img src="./Photos/my-map.jpg">
+<img src="./Photos/my-map.jpg" width="500px">
 
 ### In this map I made polygons. These are the parks where the client can find the dog buddies. The client can click on this parks. 
 <img src="./Photos/polygons.jpg">
