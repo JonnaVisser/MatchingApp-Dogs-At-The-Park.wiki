@@ -5,13 +5,13 @@ For my application I used 2 APIs. These APIs are completely in line with my them
 The web API that I used is the Geolocation API. The Geolocation API allows the user to provide their location to web applications if they so desire. For privacy reasons, the user is asked for permission to report location information. 
 
 ### So, the client gets a pop-up with the question if he or she wants to share their location
-<img src="./Photos/geolocation-part1.jpg">
+<img src="./Photos/geolocation-part1.jpg" width="500">
 
 ### When the client allow to share their location than they will see a map and there will also be a marker on their location. 
-<img src="./Photos/geolocation-allow.jpg">
+<img src="./Photos/geolocation-allow.jpg" width="500">
 
 ### When the client block to share their location, he or she will get a pop-up. After the pop-up there will not be a map but instead of that there is a drop-down menu with the parks.
-<img src="./Photos/geolocation-block.jpg">
+<img src="./Photos/geolocation-block.jpg" width="500">
 
 ### The Code
 This is the code I used to make this happen. With the function `navigator.geolocation.geCurrentPosition` I asked the client to share their location. If the client allows that the `userCoords = [position.coords.latitude, position.coords.longitude];`is used.With this code the coordinates of the client will be shared. After allowing I start the function `redrawMap`. This function I will explain later with the public API. If the client choose to block their location they will get a pop-up with "You've denied access to your location. Don't worry, that's ok! ;) just choose a location from the dropdown instead :)" after that the function `disableMap` will start. Also this function I will explain later. The last two rules of code I also used and explained in my Progressive Enhancement. So for this event I did the same and make sure that the event listeners move on each reload to prevent multi-trigger behavior.
@@ -44,7 +44,7 @@ For my Public API I decided to use Leaflet. With this API I can make a map. Leaf
 <img src="./Photos/polygons.jpg" width="500">
 
 ### If the client allows his location with the web API a marker will be on the map with the location of the client. 
-<img src="./Photos/geolocation-allow.jpg">
+<img src="./Photos/geolocation-allow.jpg" width="500">
 
 ### The Code
 #### HTML
