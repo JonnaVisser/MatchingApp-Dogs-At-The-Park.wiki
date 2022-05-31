@@ -9,5 +9,14 @@ Git has three main states that your files can reside in: modified, staged, and c
 * Committed means that the data is safely stored in your local database. 
 <img src="./Photos/git.png">
 
+## How to install
+So with Git you get files and send them. This is easy to do. You do this in a terminal and in that terminal you first need to install git in a folder that you use for your repositories. This is how you do this:
+
+`gitadd .` to get and select all files in your selected folder
+`git commit -m "here you write a message` describe what the change is"
+`git push` send everything!
+
+---
+
 #### Resources
 * https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F 

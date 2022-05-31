@@ -8,8 +8,8 @@
 * [Building     :wrench:](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/building)
   
 ## Configuration
-* [Version Control](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/versioncontrol)
-* [Git](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/git)
+* [Version Control  :space_invader:](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/versioncontrol)
+* [Git  :file_folder:](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/git)
 * [GitHub](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/github)
 * [Terminal](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/terminal)
 * [Markdown](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/markdown)
