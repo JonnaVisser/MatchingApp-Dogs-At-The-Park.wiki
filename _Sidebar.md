@@ -13,6 +13,7 @@
 * [GitHub   :octocat:](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/github)
 * [Terminal  :computer:](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/terminal)
 * [Markdown  :black_nib:](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/markdown)
+* [Coding Standards   :heavy_exclamation_mark:](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/codingstandards)
 * [linters :ribbon:](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/linters)
 * [Heroku    :partly_sunny:](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/heroku)
   

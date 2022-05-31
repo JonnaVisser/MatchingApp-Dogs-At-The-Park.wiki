@@ -11,7 +11,7 @@ In the collection "Hondenmaatjes" I put the data of the dog buddies who are avai
 <img src="./Photos/hondenmaatjes-vondelpark.jpg" width="500">
 
 #### The Code
-This is the code that includes the find operation. I go to my collecion "hondenmaatjes with this code:`db.collection("hondenmaatjes")`. With the query I asked to filter on the park the client clicked on:`const query = { park: req.query.park };`.
+This is the code that includes the find operation. I go to my collecion "hondenmaatjes with this code:`db.collection("hondenmaatjes")`. With the query I asked to filter on the park the client clicked on:`const query = { park: req.query.park };`. A database event always needs a `async` and an `await` so data has time to be retrieved from the database. 
 ```js
 app.get('/overzicht', async (req, res) =>
 {
