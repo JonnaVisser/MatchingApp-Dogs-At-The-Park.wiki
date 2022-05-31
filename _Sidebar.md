@@ -26,4 +26,4 @@
 * [API  :world_map:](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/api)
   
 ## Meta
-* [Feedback :construction_worker:](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/feedback)
+* [Feedback & Help :construction_worker:](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/feedback&help)
