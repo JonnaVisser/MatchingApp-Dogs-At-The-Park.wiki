@@ -3,9 +3,9 @@ My feature that I will make has some requirements that it needs to have. These r
 ## Must have 
 -	Other dog owners see your location 
 -	See the dog owners in the parks 
--	Choose your park where you wan to go
+-	Choose your park where you want to go
 -   Check out
--   Insert, update and deleter you dog(s)
+-   Insert, update and delete you dog(s)
 ## Nice to have
 -	You have a profile with picture and some personal information 
 -	Other dog owners have a picture and some personal information 

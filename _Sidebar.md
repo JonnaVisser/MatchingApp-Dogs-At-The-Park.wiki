@@ -1,29 +1,29 @@
 ## Concept
-* [Ideas & Concept   :pencil2:](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/ideas&concept)
-* [Job Stories  :briefcase:](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/jobstories)
-* [Requirements list    :page_with_curl:](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/requirementslist)
-* [Target audience & Research   :dart:](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/targetaudience)
-* [ :pencil:Wireflow](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/wireflow)
-* [High-fidelity    :sparkles:](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/highfidelity)
-* [Building     :wrench:](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/building)
+* [:pencil2:Ideas & Concept](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/ideas&concept)
+* [:briefcase:Job Stories](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/jobstories)
+* [:page_with_curl:Requirements list](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/requirementslist)
+* [:dart:Target audience & Research](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/targetaudience)
+* [:pencil:Wireflow](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/wireflow)
+* [:sparkles:High-fidelity](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/highfidelity)
+* [:wrench:Building](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/building)
   
 ## Configuration
-* [Version Control  :space_invader:](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/versioncontrol)
-* [Git  :file_folder:](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/git)
-* [GitHub   :octocat:](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/github)
-* [Terminal  :computer:](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/terminal)
-* [Markdown  :black_nib:](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/markdown)
-* [Coding Standards   :heavy_exclamation_mark:](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/codingstandards)
-* [linters :ribbon:](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/linters)
-* [Heroku    :partly_sunny:](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/heroku)
+* [:space_invader:Version Control](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/versioncontrol)
+* [:file_folder:Git](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/git)
+* [:octocat:GitHub](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/github)
+* [:computer:Terminal](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/terminal)
+* [:black_nib:Markdown](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/markdown)
+* [:heavy_exclamation_mark:Coding Standards](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/codingstandards)
+* [:ribbon:linters](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/linters)
+* [:partly_sunny:Heroku](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/heroku)
   
 ## Server-side
-* [Templating Engine  :paperclips:](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/templating)
-* [Database Structure   	:floppy_disk:](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/database)
+* [:paperclips:Templating Engine](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/templating)
+* [:floppy_disk:Database Structure](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/database)
 
 ## Client-side
-* [Progressive Enhancement   :sparkling_heart:](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/progressiveenhancement)
-* [API  :world_map:](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/api)
+* [:sparkling_heart:Progressive Enhancement](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/progressiveenhancement)
+* [:world_map:API](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/api)
   
 ## Meta
-* [Feedback & Help :construction_worker:](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/feedback&help)
+* [:construction_worker:Feedback & Help](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/feedback&help)

@@ -10,7 +10,7 @@ Git has three main states that your files can reside in: modified, staged, and c
 <img src="./Photos/git.png">
 
 ## How to install
-So with Git you get files and send them. This is easy to do. You do this in a terminal and in that terminal you first need to install git in a folder that you use for your repositories. This is how you do this:
+So, with Git you get files and send them. This is easy to do. You do this in a terminal and in that terminal, you first need to install git in a folder that you use for your repositories. This is how you do this:
 
 `gitadd .` to get and select all files in your selected folder
 `git commit -m "here you write a message` describe what the change is"
@@ -19,4 +19,5 @@ So with Git you get files and send them. This is easy to do. You do this in a te
 ---
 
 #### Resources
-* https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F 
+* https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F
+

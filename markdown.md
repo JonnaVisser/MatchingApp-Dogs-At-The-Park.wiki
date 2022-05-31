@@ -14,7 +14,7 @@ To get a stripe through your tex you have to put ~~.
 So ~~this text is strikethrough text~~ 
 
 ## Headings
-To make headings in markdown you have to use the #. So you can start with heading 1 that is one #, for heading two you put two ##, for heading three it is ofcourse three ###. This can go on and on.
+To make headings in markdown you have to use the #. So you can start with heading 1 that is one #, for heading two you put two ##, for heading three it is of course three ###. This can go on and on.
 
 ## Images
 If you use web images you can put them in markdown like this ![text image](link image). If you want to see a title when you hover the picture, you need to put the title with the link image. So like this: ![text image](link image “here the title”). 
@@ -48,7 +48,7 @@ This is the second paragraph.
 With the > before a sentence you make a block quote.
 
 ## Code Blocks
-to make a code block the best way to do that is put ``` after that put the language of your code and then your code and end up with again ```.  so its like:
+to make a code block the best way to do that is put ``` after that put the language of your code and then your code and end up with again ```.  so it’s like:
 
 ```php
 $age = 27;
@@ -66,4 +66,4 @@ Var x = 100;
 ```
 
 #### Resources
-* https://www.youtube.com/watch?v=Je5w18nn-e8&list=PLu8EoSxDXHP7v7K5nZSMo9XWidbJ_Bns3&index=1&ab_channel=WesBos
+* https://www.youtube.com/watch?v=Je5w18nn-e8&list=PLu8EoSxDXHP7v7K5nZSMo9XWidbJ_Bns3&index=1&ab_channel=WesBos  

@@ -7,14 +7,14 @@ The web API that I used is the Geolocation API. The Geolocation API allows the u
 ### So, the client gets a pop-up with the question if he or she wants to share their location
 <img src="./Photos/geolocation-part1.jpg" width="500">
 
-### When the client allow to share their location than they will see a map and there will also be a marker on their location. 
+### When the client allows to share their location than they will see a map and there will also be a marker on their location. 
 <img src="./Photos/geolocation-allow.jpg" width="500">
 
 ### When the client block to share their location, he or she will get a pop-up. After the pop-up there will not be a map but instead of that there is a drop-down menu with the parks.
 <img src="./Photos/geolocation-block.jpg" width="500">
 
 ### The Code
-This is the code I used to make this happen. With the function `navigator.geolocation.geCurrentPosition` I asked the client to share their location. If the client allows that the `userCoords = [position.coords.latitude, position.coords.longitude];`is used.With this code the coordinates of the client will be shared. After allowing I start the function `redrawMap`. This function I will explain later with the public API. If the client choose to block their location they will get a pop-up with "You've denied access to your location. Don't worry, that's ok! ;) just choose a location from the dropdown instead :)" after that the function `disableMap` will start. Also this function I will explain later. The last two rules of code I also used and explained in my Progressive Enhancement. So for this event I did the same and make sure that the event listeners move on each reload to prevent multi-trigger behavior.
+This is the code I used to make this happen. With the function `navigator.geolocation.geCurrentPosition` I asked the client to share their location. If the client allows that the `userCoords = [position.coords.latitude, position.coords.longitude];`is used.With this code the coordinates of the client will be shared. After allowing I start the function `redrawMap`. This function I will explain later with the public API. If the client chooses to block their location, they will get a pop-up with "You've denied access to your location. Don't worry, that's ok! ;) just choose a location from the dropdown instead :)" after that the function `disableMap` will start. Also, this function I will explain later. The last two rules of code I also used and explained in my Progressive Enhancement. So, for this event I did the same and make sure that the event listeners move on each reload to prevent multi-trigger behavior.
 ```js
 function getUserLocationAndSetMap()
 {
@@ -40,7 +40,7 @@ For my Public API I decided to use Leaflet. With this API I can make a map. Leaf
 ### So, this is the map I made with leaflet and mapbox:
 <img src="./Photos/my-map.jpg" width="500">
 
-### In this map I made polygons. These are the parks where the client can find the dog buddies. The client can click on this parks. 
+### In this map I made polygons. These are the parks where the client can find the dog buddies. The client can click on these parks. 
 <img src="./Photos/polygons.jpg" width="500">
 
 ### If the client allows his location with the web API a marker will be on the map with the location of the client. 
@@ -71,7 +71,7 @@ L.tileLayer('https://api.mapbox.com/styles/v1/{id}/tiles/{z}/{x}/{y}?access_toke
     }).addTo(map);
 ```
 
-In my web API I already mentioned two functions. the `redrawMap` function and the `disableMap` function. If the client answer my web API, so to share their location or not, one of this function wil fire. If the client allows to share their location the function `redrawMap` will be triggered. In this function the map will load again with a timeout with `setTimeout` set on 300ms. The location of the client will add in this function to the map with a marker and the map will show this place where the marker is placed. If the client blocks to share their location the `disableMap` function will be triggered. This function will delete the map and add the dropdown menu. This is the same as in my Progressive Enhancement. This function has also a timeout for 300ms. This timeouts make sure the page will load on the right way no matter how fast the page will load. 
+In my web API I already mentioned two functions. the `redrawMap` function and the `disableMap` function. If the client answers my web API, so to share their location or not, one of this function wil fire. If the client allows to share their location the function `redrawMap` will be triggered. In this function the map will load again with a timeout with `setTimeout` set on 300ms. The location of the client will add in this function to the map with a marker and the map will show this place where the marker is placed. If the client blocks to share their location the `disableMap` function will be triggered. This function will delete the map and add the dropdown menu. This is the same as in my Progressive Enhancement. This function has also a timeout for 300ms. These timeouts make sure the page will load on the right way no matter how fast the page will load. 
 ```js
 function redrawMap()
 {
@@ -97,7 +97,7 @@ function disableMap()
 }
 ```
 
-So at last I had to make polygons around the parks where the client can find dog buddies. with `polygon.bindPopup("Ga naar Vondelpark")` I made a pop-up for every park. The pop-ups wil appear when the client click on the park. With the code `.addEventListener('click', e =>{window.location.href` I made it possible to click on the parks and go to the right page with dog buddies. 
+So, at last I had to make polygons around the parks where the client can find dog buddies. with `polygon.bindPopup("Ga naar Vondelpark")` I made a pop-up for every park. The pop-ups wil appear when the client clicks on the park. With the code `.addEventListener('click', e =>{window.location.href` I made it possible to click on the parks and go to the right page with dog buddies. 
 ```js
 var polygon = L.polygon([
     [52.35636188129635, 4.854871821755217],

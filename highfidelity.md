@@ -19,8 +19,8 @@ These are the Icons I use. <br>
 <img src="./Photos/ideeprogressiveenhancement.jpg">
 <img src="./Photos/allesxd.jpg">
 
-### Proces
-When you look at the end result there are some differences I made. The way I show the location of the dog buddies and the map are the two big changes. 
+### Process
+When you look at the result there are some differences I made. The way I show the location of the dog buddies and the map are the two big changes. 
 
 ---
 

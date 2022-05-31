@@ -1,21 +1,21 @@
 # Progressive enhancement
-In my feature I will focus on location. That's why I choosed to do a map as a progressive enhancement. So, if Javascript is working and  the client allows acces to his/her location they will see a map where it's possible to go to one of the parks, where you can find dog buddies. If Javascript is not working the client can still go to one of the parks with the dog buddies, but the client will then not see the map but just a dropdown menu with the parks. 
+In my feature I will focus on location. That's why I chose to do a map as a progressive enhancement. So, if JavaScript is working and the client allows access to his/her location they will see a map where it's possible to go to one of the parks, where you can find dog buddies. If JavaScript is not working the client can still go to one of the parks with the dog buddies, but the client will then not see the map but just a dropdown menu with the parks. 
 
 ## The map
-### So, if Javascript is working the client will see this map. 
+### So, if JavaScript is working the client will see this map. 
 <img src="./Photos/javascript-on.jpg" width="500">
 
 
 ## Dropdown Menu
-### When Javascript is not working the client will see this dropdown menu with the parks.
+### When JavaScript is not working the client will see this dropdown menu with the parks.
 
 <img src="./Photos/javascript-off.jpg" width="500">
 
 ## The Code
-To make it happen that the map is visible when Javascript is working and that te dropdown is visible when Javascript is not working I used the following code:
+To make it happen that the map is visible when JavaScript is working, and that the dropdown is visible when JavaScript is not working I used the following code:
 
 ### HTML
-In the HTML I added two ID's. one for the map and one for the dropdown. The map also get a class with hidden. 
+In the HTML I added two ID's. one for the map and one for the dropdown. The map also gets a class with hidden. 
 ```html
 <div id="map" class="hidden" style="height:680px;"></div>
 
@@ -65,7 +65,7 @@ document.addEventListener("readystatechange", enableMap);
 * https://www.javatpoint.com/javascript-classlist
 * https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/removeEventListener
 * https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener
-  
+
 
 
 

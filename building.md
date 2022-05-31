@@ -26,7 +26,7 @@ In my CSS code I added comments who tell you which part of the web application i
 *see here my style.css for Matchingapp dogs at the park:https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/blob/main/public/css/style.css*
 
 ## The Result
-After puting my idea in code this is the result for my feature:
+After putting my idea in code this is the result for my feature:
 
 <img src="./Photos/index.jpg" width="500">
 <img src="./Photos/overzicht.jpg" width="500">

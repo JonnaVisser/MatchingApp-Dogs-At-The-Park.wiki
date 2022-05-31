@@ -1,8 +1,8 @@
 # Database
-In this project I used a database. A database ensures that data can be stored online and that users can request the same data. For this project I used MongDB as my database. The reason for that is because school asked us to use MongoDB. MongoDB is an open source NoSQL database management program. NoSQL is a non-relational database. That means that this database does not use the relational way with schema of rows and columns like a SQL databases do. For me it was the first time to work with a database. So it was sometimes a hard to understand how everything works.
+In this project I used a database. A database ensures that data can be stored online and that users can request the same data. For this project I used MongDB as my database. The reason for that is because school asked us to use MongoDB. MongoDB is an open-source NoSQL database management program. NoSQL is a non-relational database. That means that this database does not use the relational way with schema of rows and columns like SQL databases do. For me it was the first time to work with a database. So, it was sometimes a hard to understand how everything works.
 
 ## My Database Structure
-In my MongoDB database I add two collection. One collection is "hondenmaatjes" and the other is "honden". 
+In my MongoDB database I add two collections. One collection is "hondenmaatjes" and the other is "honden". 
 
 ### Hondenmaatjes
 In the collection "Hondenmaatjes" I put the data of the dog buddies who are available in the parks. You will find 5 documents written in JSON in this collection. Every document has an "id", a "slug", the names of the owner and the dog("name"), the ages of the owner and the dog ("years"), The "park" where they are, and the "keywords" with information about them.  With this collection a add a find operation in my server. With this operation I made it possible to filter the data. So when the client click on the park where they want to go, they only see the data out of this collection with the right park. 
@@ -11,7 +11,7 @@ In the collection "Hondenmaatjes" I put the data of the dog buddies who are avai
 <img src="./Photos/hondenmaatjes-vondelpark.jpg" width="500">
 
 #### The Code
-This is the code that includes the find operation. I go to my collecion "hondenmaatjes with this code:`db.collection("hondenmaatjes")`. With the query I asked to filter on the park the client clicked on:`const query = { park: req.query.park };`. A database event always needs a `async` and an `await` so data has time to be retrieved from the database. 
+This is the code that includes the find operation. I go to my collection "hondenmaatjes with this code:`db.collection("hondenmaatjes")`. With the query I asked to filter on the park the client clicked on:`const query = { park: req.query.park };`. A database event always needs a `async` and an `await` so data has time to be retrieved from the database. 
 ```js
 app.get('/overzicht', async (req, res) =>
 {
@@ -35,7 +35,7 @@ app.get('/blokjesoverzicht', (req, res) =>
 ```
 
 ### Honden
-The collection "honden" is connected to my form in my web application. In this form it is possible te add a dog, remove a dog, and to update a dog. To make it possible to add, remove and update dogs I used three operations in my server. The insert operation, the delete operation and the update operation.  
+The collection "honden" is connected to my form in my web application. In this form it is possible to add a dog, remove a dog, and to update a dog. To make it possible to add, remove and update dogs I used three operations in my server. The insert operation, the delete operation and the update operation.  
 <img src="./Photos/collection-honden.jpg" width="500">
 <img src="./Photos/bijwerken-verwijderen.jpg" width="500">
 <img src="./Photos/toevoegen.jpg" width="500">
@@ -96,4 +96,3 @@ app.post('/formulier', async (req, res) =>
 * https://www.mongodb.com/docs/manual/reference/operator/query/and/#mongodb-query-op.-and
 * https://www.mongodb.com/docs/manual/reference/operator/query/
 * https://www.mongodb.com/docs/manual/reference/operator/query/exists/#mongodb-query-op.-exists
-* 
