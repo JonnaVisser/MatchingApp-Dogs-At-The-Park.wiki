@@ -1,5 +1,5 @@
 ## Concept
-* [:pencil2:Ideas & Concept](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/ideas&concept)
+* [:pencil2: Ideas & Concept](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/ideas&concept)
 * [:briefcase:Job Stories](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/jobstories)
 * [:page_with_curl:Requirements list](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/requirementslist)
 * [:dart:Target audience & Research](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/targetaudience)
