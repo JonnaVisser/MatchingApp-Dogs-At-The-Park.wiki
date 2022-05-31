@@ -12,16 +12,16 @@ To make my code organized and pretty, I used a formatter. The one I used is the 
 The comments in my code have three functions. The first one is to give a particular block code a header. The second way is for the subheadings in my code. The third function is to explain what that particular function is doing. For EJS it works a little different. There I used `<%#Put your comment here%>` for writing comments. 
 
 ### This is a header comment<br>
-<img src="./Photos/headercode.jpg">
+<img src="./Photos/headercode.jpg" width="600">
 
 ### This is a subheading<br>
-<img src="./Photos/subheadingcode.jpg">
+<img src="./Photos/subheadingcode.jpg" width="600">
 
 ### This one describes a function<br>
-<img src="./Photos/functioncode.jpg">
+<img src="./Photos/functioncode.jpg" width="600">
 
 ### This is a EJS comment<br>
-<img src="./Photos/ejscomment.jpg">
+<img src="./Photos/ejscomment.jpg" width="600">
 
 ---
 
