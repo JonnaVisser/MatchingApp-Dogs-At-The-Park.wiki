@@ -1,5 +1,5 @@
 # GitHub
-<img src="./Photos/githubgoed.png" width="300"><br>
+<img src="./Photos/githubgoed.jpg" width="300"><br>
 GitHub is an online software development platform used for storing, tracking, and collaborating on software projects. It enables developers to upload their own code files and to collaborate with fellow developers on open-source projects.
 
 ## Repository.
