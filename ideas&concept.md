@@ -13,5 +13,7 @@ Out of al the ideas in the mindmap I choose to go with a matching app to match d
 # Concept
 My concept is a matching app to match dog owners in the park. So, the idea is that dog owners can meet each other in the park through the app. With this idea it's possible to get to know the dog owners in the neighbourhood and to become dog buddies with your neighbours.  
 
+---
+
 #### Resources
 * https://miro.com/app/board/uXjVOPI612Y=/
