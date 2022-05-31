@@ -19,5 +19,5 @@ So, with Git you get files and send them. This is easy to do. You do this in a t
 ---
 
 #### Resources
-* https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F
+* 1.3 getting started - what is Git? Git. (n.d.). Retrieved May 2022, from https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F 
 

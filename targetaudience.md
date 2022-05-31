@@ -16,8 +16,8 @@ So DogCha! is like my concept but I will focus on finding dog owners in the park
 ---
 
 #### Resources
-* https://www.dogcha.com/
-* https://barkhappy.com/barkhappy-new-mobile-app-for-dog-owners-launches-nationwide/
-* https://play.google.com/store/apps/details?id=com.technodac.dogcha&hl=nl&gl=US
-* https://www.tele2.nl/blog/honden-app/#:~:text=Honden%20app%3A%20Dogo&text=Hierin%20vind%20je%20een%20heleboel,zelfs%20zijn%20eigen%20riem%20brengen.
+* A social media app exclusive for your dog/S! DogCha! (2021, January 24). Retrieved May 2022, from https://www.dogcha.com/ 
+* Samuel, N. (2016, June 8). Barkhappy, new mobile app for dog owners launches nationwide. BarkHappy. Retrieved May 2022, from https://barkhappy.com/barkhappy-new-mobile-app-for-dog-owners-launches-nationwide/ 
+* Google. (n.d.). Dogcha! social community voor Honden Bezitters - Apps op Google play. Google. Retrieved May 2022, from https://play.google.com/store/apps/details?id=com.technodac.dogcha&amp;hl=nl&amp;gl=US 
+* Jefta.dendulk. (2020, October 5). De Beste Honden Apps? check ze hier! 5x de beste honden app | Tele2 Blog. Retrieved May 2022, from https://www.tele2.nl/blog/honden-app/#:~:text=Honden%20app%3A%20Dogo&amp;text=Hierin%20vind%20je%20een%20heleboel,zelfs%20zijn%20eigen%20riem%20brengen. 
 

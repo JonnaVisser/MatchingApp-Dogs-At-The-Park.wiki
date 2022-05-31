@@ -13,5 +13,5 @@ Setting up ESlint was easy to do. I still find it difficult to determine the rul
 ---
 
 #### Resources
-* https://eslint.org/
-* https://www.youtube.com/watch?v=clzTwZgMlqE&ab_channel=TheCodingTrain 
+* Pluggable javascript linter. ESLint. (n.d.). Retrieved May 2022, from https://eslint.org/ 
+* shiffman. (2018, March 13). Linting with ESLint. YouTube. Retrieved May 2022, from https://www.youtube.com/watch?v=clzTwZgMlqE&amp;ab_channel=TheCodingTrain 

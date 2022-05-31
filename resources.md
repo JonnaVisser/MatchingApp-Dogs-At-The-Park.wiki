@@ -1,0 +1,58 @@
+# Resources
+## Concept
+* A social media app exclusive for your dog/S! DogCha! (2021, January 24). Retrieved May 2022, from https://www.dogcha.com/ 
+* Samuel, N. (2016, June 8). Barkhappy, new mobile app for dog owners launches nationwide. BarkHappy. Retrieved May 2022, from https://barkhappy.com/barkhappy-new-mobile-app-for-dog-owners-launches-nationwide/ 
+* Google. (n.d.). Dogcha! social community voor Honden Bezitters - Apps op Google play. Google. Retrieved May 2022, from https://play.google.com/store/apps/details?id=com.technodac.dogcha&amp;hl=nl&amp;gl=US 
+* Jefta.dendulk. (2020, October 5). De Beste Honden Apps? check ze hier! 5x de beste honden app | Tele2 Blog. Retrieved May 2022, from https://www.tele2.nl/blog/honden-app/#:~:text=Honden%20app%3A%20Dogo&amp;text=Hierin%20vind%20je%20een%20heleboel,zelfs%20zijn%20eigen%20riem%20brengen. 
+* Sign up: Miro: Online whiteboard for visual collaboration. Miro. (n.d.). Retrieved May 2022, from https://miro.com/app/board/uXjVOPI612Y=/ 
+* Google. (n.d.). Google fonts. Retrieved May 2022, from https://fonts.google.com/specimen/Quicksand?query=qui#standard-styles 
+* Google. (n.d.). Google fonts. Retrieved May 2022, from https://fonts.google.com/specimen/Bentham?query=bentham#standard-styles 
+## Configuration
+* D. J., S. D. C. (2020, December 11). Introduction to git and types of version control systems. Serengeti. Retrieved May 2022, from https://serengetitech.com/tech/introduction-to-git-and-types-of-version-control-systems/ 
+* git. (n.d.). 1.1 getting started - about version control. Git. Retrieved May 2022, from https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control 
+* Keary, T. (2022, March 31). Windows powershell commands cheat sheet (PDF), Tips &amp; Lists. Comparitech. Retrieved May 31, 2022, from https://www.comparitech.com/net-admin/powershell-cheat-sheet/ 
+* Sdwheeler. (n.d.). New-item (microsoft.powershell.management) - powershell. (Microsoft.PowerShell.Management) - PowerShell | Microsoft Docs. Retrieved May 2022, from https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.management/new-item?view=powershell-7.2 
+* wesbos. (2016, March 4). Mastering markdown - series trailer. YouTube. Retrieved May 2022, from https://www.youtube.com/watch?v=Je5w18nn-e8&amp;list=PLu8EoSxDXHP7v7K5nZSMo9XWidbJ_Bns3&amp;index=1&amp;ab_channel=WesBos 
+* Pluggable javascript linter. ESLint. (n.d.). Retrieved May 2022, from https://eslint.org/ 
+* shiffman. (2018, March 13). Linting with ESLint. YouTube. Retrieved May 2022, from https://www.youtube.com/watch?v=clzTwZgMlqE&amp;ab_channel=TheCodingTrain 
+* Heroku. Cloud Application Platform. (n.d.). Retrieved May 2022, from https://www.heroku.com/ 
+* Starting an open source project. Open Source Guides. (2022, May 23). Retrieved May 2022, from https://opensource.guide/starting-a-project/ 
+* GitHub flow. GitHub Docs. (n.d.). Retrieved May 2022, from https://docs.github.com/en/get-started/quickstart/github-flow 
+* Hello world. GitHub Docs. (n.d.). Retrieved May 2022, from https://docs.github.com/en/get-started/quickstart/hello-world 
+* About readmes. GitHub Docs. (n.d.). Retrieved May 2022, from https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes#creating-your-wiki 
+* 1.3 getting started - what is Git? Git. (n.d.). Retrieved May 2022, from https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F 
+* Microsoft. (2021, November 3). Basic editing in visual studio code. RSS. Retrieved May 2022, from https://code.visualstudio.com/docs/editor/codebasics 
+* ToumiToumi 2, Kas ElvirovKas Elvirov 6, Quang VanQuang Van 10.7k1212 gold badges5252 silver badges5959 bronze badges, A.BA.B  19k33 gold badges3131 silver badges6464 bronze badges, Abhishek GautamAbhishek Gautam  1, Liam KernighanLiam Kernighan 1, &amp; RonenRonen  1. (1962, November 1). How can I comment the EJS code (JS node) without getting an error. Stack Overflow. Retrieved May 2022, from https://stackoverflow.com/questions/29180611/how-can-i-comment-the-ejs-code-js-node-without-getting-an-error  
+## Server-side
+* EJS. (n.d.). Retrieved May 2022, from https://ejs.co/#install 
+* Getting started. Pug. (n.d.). Retrieved May 2022, from https://pugjs.org/api/getting-started.html 
+* Handlebars. (n.d.). Retrieved May 2022, from https://handlebarsjs.com/ 
+* Regis ZalemanRegis Zaleman 3, StanleyZhengStanleyZheng 3, JbirdJbird  2, Om Prakash SharmaOm Prakash Sharma                    1, Kristóf AczélKristóf Aczél 23722 silver badges33 bronze badges, pzrqpzrq1, Achintha IsuruAchintha Isuru                    1, xetryDcoderxetryDcoder 12511 silver badge77 bronze badges, &amp; Shahidullah Muffakir Shahidullah Muffakir                    1122 bronze badges. (1959, July 1). Can I use conditional statements with EJS templates (in JMVC)? Stack Overflow. Retrieved May 2022, from https://stackoverflow.com/questions/8216918/can-i-use-conditional-statements-with-ejs-templates-in-jmvc 
+* NodeJs Express EJS layouts and partials - raddy. (n.d.). Retrieved May 3, 2022, from https://www.raddy.dev/blog/nodejs-express-layouts-and-partials/ 
+* YouTube. (2020, August 20). Node.js express EJS layouts and partials tutorial. YouTube. Retrieved May 2022, from https://www.youtube.com/watch?v=lYVKbAn5Od0&amp;list=PL-oyFSB1BovJdlWJV1-0IK5C_SI4JLA9W&amp;index=2&amp;ab_channel=Raddy 
+* NodeJS setup with Express, HTML, CSS, JS &amp; Ejs - Raddy. (n.d.). Retrieved May 2022, from https://www.raddy.dev/blog/nodejs-setup-with-html-css-js-ejs/ 
+* YouTube. (2020, June 12). Node.js setup using Express, HTML, CSS, JS &amp; EJS for Beginners. YouTube. Retrieved May 2022, from https://www.youtube.com/watch?v=A01KtJTv1oc&amp;ab_channel=Raddy 
+* YouTube. (2018, October 27). NodeJS for beginners: Getting started with EJS templates with Express. YouTube. Retrieved May 2022, from https://www.youtube.com/watch?v=VM-2xSaDxJc&amp;ab_channel=NoobCoder 
+* Usage examples.css-134mg1q{-webkit-align-self:center;-ms-flex-item-align:center;align-self:center;padding:0 10px;visibility:hidden;}.css-6vrlzm{border-radius:0!important;display:initial!important;margin:initial!important;}.css-1l4s55v{margin-top:-175px;position:absolute;padding-bottom:2px;}. Usage Examples - Node.js. (n.d.). Retrieved May 2022, from https://www.mongodb.com/docs/drivers/node/current/usage-examples/ 
+* Google. (n.d.). Google search. Retrieved May 2022, from https://www.google.com/search?q=what%2Bis%2Bmongodb&amp;oq=what%2Bis%2Bmongodb&amp;aqs=chrome..69i57j0i512l9.3696j0j7&amp;sourceid=chrome&amp;ie=UTF-8 
+* Google. (n.d.). Google search. Retrieved May 2022, from https://www.google.com/search?q=what%2Bis%2Ba%2Bdatabase&amp;oq=what%2Bis%2Ba%2Bdatabase&amp;aqs=chrome..69i57j0i512l9.3248j0j7&amp;sourceid=chrome&amp;ie=UTF-8 
+* Template literals (template strings) - javascript: MDN. JavaScript | MDN. (n.d.). Retrieved May 2022, from https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals?retiredLocale=nl 
+* Insert a document.css-134mg1q{-webkit-align-self:center;-ms-flex-item-align:center;align-self:center;padding:0 10px;visibility:hidden;}.css-6vrlzm{border-radius:0!important;display:initial!important;margin:initial!important;}.css-1l4s55v{margin-top:-175px;position:absolute;padding-bottom:2px;}. Insert a Document - Node.js. (n.d.). Retrieved May 2022, from https://www.mongodb.com/docs/drivers/node/current/usage-examples/insertOne/  
+* Update a document.css-134mg1q{-webkit-align-self:center;-ms-flex-item-align:center;align-self:center;padding:0 10px;visibility:hidden;}.css-6vrlzm{border-radius:0!important;display:initial!important;margin:initial!important;}.css-1l4s55v{margin-top:-175px;position:absolute;padding-bottom:2px;}. Update a Document - Node.js. (n.d.). Retrieved May 2022, from https://www.mongodb.com/docs/drivers/node/current/usage-examples/updateOne/ 
+* Delete a document.css-134mg1q{-webkit-align-self:center;-ms-flex-item-align:center;align-self:center;padding:0 10px;visibility:hidden;}.css-6vrlzm{border-radius:0!important;display:initial!important;margin:initial!important;}.css-1l4s55v{margin-top:-175px;position:absolute;padding-bottom:2px;}. Delete a Document - Node.js. (n.d.). Retrieved May 2022, from https://www.mongodb.com/docs/drivers/node/current/usage-examples/deleteOne/ 
+* $and.css-134mg1q{-webkit-align-self:center;-ms-flex-item-align:center;align-self:center;padding:0 10px;visibility:hidden;}.css-6vrlzm{border-radius:0!important;display:initial!important;margin:initial!important;}.css-1l4s55v{margin-top:-175px;position:absolute;padding-bottom:2px;}. $and - MongoDB Manual. (n.d.). Retrieved May 2022, from https://www.mongodb.com/docs/manual/reference/operator/query/and/#mongodb-query-op.-and 
+* Query and projection operators.css-134mg1q{-webkit-align-self:center;-ms-flex-item-align:center;align-self:center;padding:0 10px;visibility:hidden;}.css-6vrlzm{border-radius:0!important;display:initial!important;margin:initial!important;}.css-1l4s55v{margin-top:-175px;position:absolute;padding-bottom:2px;}. Query and Projection Operators - MongoDB Manual. (n.d.). Retrieved May 2022, from https://www.mongodb.com/docs/manual/reference/operator/query/ 
+* $exists.css-134mg1q{-webkit-align-self:center;-ms-flex-item-align:center;align-self:center;padding:0 10px;visibility:hidden;}.css-6vrlzm{border-radius:0!important;display:initial!important;margin:initial!important;}.css-1l4s55v{margin-top:-175px;position:absolute;padding-bottom:2px;}. $exists - MongoDB Manual. (n.d.). Retrieved May 2022, from https://www.mongodb.com/docs/manual/reference/operator/query/exists/#mongodb-query-op.-exists 
+## Client-side
+* Document.querySelector() - web apis: MDN. Web APIs | MDN. (n.d.). Retrieved May 2022, from https://developer.mozilla.org/en-US/docs/Web/API/Document/querySelector?retiredLocale=nl 
+* Element.classList - web apis: MDN. Web APIs | MDN. (n.d.). Retrieved May 2022, from https://developer.mozilla.org/en-US/docs/Web/API/Element/classList 
+* Display - CSS: Cascading style sheets: MDN. CSS: Cascading Style Sheets | MDN. (n.d.). Retrieved May 2022, from https://developer.mozilla.org/en-US/docs/Web/CSS/display 
+* JavaScript classlist - javatpoint. www.javatpoint.com. (n.d.). Retrieved May 2022, from https://www.javatpoint.com/javascript-classlist 
+* EventTarget.removeEventListener() - web apis: MDN. Web APIs | MDN. (n.d.). Retrieved May 2022, from https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/removeEventListener 
+* EventTarget.addEventListener() - web apis: MDN. Web APIs | MDN. (n.d.). Retrieved May 2022, from https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener 
+* Geolocation API - web apis: MDN. Web APIs | MDN. (n.d.). Retrieved May 2022, from https://developer.mozilla.org/en-US/docs/Web/API/Geolocation_API 
+* An open-source JavaScript library for interactive maps. Leaflet. (n.d.). Retrieved May 2022, from https://leafletjs.com/ 
+* Introduction to web apis - learn web development: MDN. Learn web development | MDN. (n.d.). Retrieved May 2022, from https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Client-side_web_APIs/Introduction 
+* Public-Apis. (n.d.). Public-apis/public-apis: A collective list of Free Apis. GitHub. Retrieved May 2022, from https://github.com/public-apis/public-apis 
+* Quick start guide - leaflet - A JavaScript library for interactive maps. Leaflet. (n.d.). Retrieved May 2022, from https://leafletjs.com/examples/quick-start/ 
+* EventTarget.addEventListener() - web apis: MDN. Web APIs | MDN. (n.d.). Retrieved May 2022, from https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener 

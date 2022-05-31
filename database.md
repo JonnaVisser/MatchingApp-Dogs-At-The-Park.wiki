@@ -86,13 +86,13 @@ app.post('/formulier', async (req, res) =>
 ---
 
 #### Resources
-* https://www.mongodb.com/docs/drivers/node/current/usage-examples/
-* https://www.google.com/search?q=what+is+mongodb&oq=what+is+mongodb&aqs=chrome..69i57j0i512l9.3696j0j7&sourceid=chrome&ie=UTF-8
-* https://www.google.com/search?q=what+is+a+database&oq=what+is+a+database&aqs=chrome..69i57j0i512l9.3248j0j7&sourceid=chrome&ie=UTF-8
-* https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals?retiredLocale=nl
-* https://www.mongodb.com/docs/drivers/node/current/usage-examples/insertOne/
-* https://www.mongodb.com/docs/drivers/node/current/usage-examples/updateOne/
-* https://www.mongodb.com/docs/drivers/node/current/usage-examples/deleteOne/
-* https://www.mongodb.com/docs/manual/reference/operator/query/and/#mongodb-query-op.-and
-* https://www.mongodb.com/docs/manual/reference/operator/query/
-* https://www.mongodb.com/docs/manual/reference/operator/query/exists/#mongodb-query-op.-exists
+* Usage examples.css-134mg1q{-webkit-align-self:center;-ms-flex-item-align:center;align-self:center;padding:0 10px;visibility:hidden;}.css-6vrlzm{border-radius:0!important;display:initial!important;margin:initial!important;}.css-1l4s55v{margin-top:-175px;position:absolute;padding-bottom:2px;}. Usage Examples - Node.js. (n.d.). Retrieved May 2022, from https://www.mongodb.com/docs/drivers/node/current/usage-examples/ 
+* Google. (n.d.). Google search. Retrieved May 2022, from https://www.google.com/search?q=what%2Bis%2Bmongodb&amp;oq=what%2Bis%2Bmongodb&amp;aqs=chrome..69i57j0i512l9.3696j0j7&amp;sourceid=chrome&amp;ie=UTF-8 
+* Google. (n.d.). Google search. Retrieved May 2022, from https://www.google.com/search?q=what%2Bis%2Ba%2Bdatabase&amp;oq=what%2Bis%2Ba%2Bdatabase&amp;aqs=chrome..69i57j0i512l9.3248j0j7&amp;sourceid=chrome&amp;ie=UTF-8 
+* Template literals (template strings) - javascript: MDN. JavaScript | MDN. (n.d.). Retrieved May 2022, from https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals?retiredLocale=nl 
+* Insert a document.css-134mg1q{-webkit-align-self:center;-ms-flex-item-align:center;align-self:center;padding:0 10px;visibility:hidden;}.css-6vrlzm{border-radius:0!important;display:initial!important;margin:initial!important;}.css-1l4s55v{margin-top:-175px;position:absolute;padding-bottom:2px;}. Insert a Document - Node.js. (n.d.). Retrieved May 2022, from https://www.mongodb.com/docs/drivers/node/current/usage-examples/insertOne/ 
+* Update a document.css-134mg1q{-webkit-align-self:center;-ms-flex-item-align:center;align-self:center;padding:0 10px;visibility:hidden;}.css-6vrlzm{border-radius:0!important;display:initial!important;margin:initial!important;}.css-1l4s55v{margin-top:-175px;position:absolute;padding-bottom:2px;}. Update a Document - Node.js. (n.d.). Retrieved May 2022, from https://www.mongodb.com/docs/drivers/node/current/usage-examples/updateOne/ 
+* Delete a document.css-134mg1q{-webkit-align-self:center;-ms-flex-item-align:center;align-self:center;padding:0 10px;visibility:hidden;}.css-6vrlzm{border-radius:0!important;display:initial!important;margin:initial!important;}.css-1l4s55v{margin-top:-175px;position:absolute;padding-bottom:2px;}. Delete a Document - Node.js. (n.d.). Retrieved May 2022, from https://www.mongodb.com/docs/drivers/node/current/usage-examples/deleteOne/ 
+* $and.css-134mg1q{-webkit-align-self:center;-ms-flex-item-align:center;align-self:center;padding:0 10px;visibility:hidden;}.css-6vrlzm{border-radius:0!important;display:initial!important;margin:initial!important;}.css-1l4s55v{margin-top:-175px;position:absolute;padding-bottom:2px;}. $and - MongoDB Manual. (n.d.). Retrieved May 2022, from https://www.mongodb.com/docs/manual/reference/operator/query/and/#mongodb-query-op.-and 
+* Query and projection operators.css-134mg1q{-webkit-align-self:center;-ms-flex-item-align:center;align-self:center;padding:0 10px;visibility:hidden;}.css-6vrlzm{border-radius:0!important;display:initial!important;margin:initial!important;}.css-1l4s55v{margin-top:-175px;position:absolute;padding-bottom:2px;}. Query and Projection Operators - MongoDB Manual. (n.d.). Retrieved May 2022, from https://www.mongodb.com/docs/manual/reference/operator/query/ 
+* $exists.css-134mg1q{-webkit-align-self:center;-ms-flex-item-align:center;align-self:center;padding:0 10px;visibility:hidden;}.css-6vrlzm{border-radius:0!important;display:initial!important;margin:initial!important;}.css-1l4s55v{margin-top:-175px;position:absolute;padding-bottom:2px;}. $exists - MongoDB Manual. (n.d.). Retrieved May 2022, from https://www.mongodb.com/docs/manual/reference/operator/query/exists/#mongodb-query-op.-exists 

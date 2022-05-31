@@ -16,4 +16,4 @@ My concept is a matching app to match dog owners in the park. So, the idea is th
 ---
 
 #### Resources
-* https://miro.com/app/board/uXjVOPI612Y=/
+* Sign up: Miro: Online whiteboard for visual collaboration. Miro. (n.d.). Retrieved May 2022, from https://miro.com/app/board/uXjVOPI612Y=/ 

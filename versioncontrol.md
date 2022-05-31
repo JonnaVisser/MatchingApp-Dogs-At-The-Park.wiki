@@ -17,5 +17,5 @@ With distributed version control systems, clients don’t just check out the lat
 ---
 
 #### Resources
-* https://serengetitech.com/tech/introduction-to-git-and-types-of-version-control-systems/
-* https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control 
+* D. J., S. D. C. (2020, December 11). Introduction to git and types of version control systems. Serengeti. Retrieved May 2022, from https://serengetitech.com/tech/introduction-to-git-and-types-of-version-control-systems/ 
+* git. (n.d.). 1.1 getting started - about version control. Git. Retrieved May 2022, from https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control 

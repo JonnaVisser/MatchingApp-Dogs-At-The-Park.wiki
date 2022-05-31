@@ -27,3 +27,4 @@
   
 ## Meta
 * [:construction_worker: Feedback & Help](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/feedback&help)
+* [:newspaper: Resources](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/resources)

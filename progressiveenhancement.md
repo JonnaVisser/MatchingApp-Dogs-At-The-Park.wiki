@@ -59,12 +59,12 @@ document.addEventListener("readystatechange", enableMap);
 ---
 
 #### Resources
-* https://developer.mozilla.org/en-US/docs/Web/API/Document/querySelector?retiredLocale=nl
-* https://developer.mozilla.org/en-US/docs/Web/API/Element/classList
-* https://developer.mozilla.org/en-US/docs/Web/CSS/display
-* https://www.javatpoint.com/javascript-classlist
-* https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/removeEventListener
-* https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener
+* Document.querySelector() - web apis: MDN. Web APIs | MDN. (n.d.). Retrieved May 2022, from https://developer.mozilla.org/en-US/docs/Web/API/Document/querySelector?retiredLocale=nl 
+* Element.classList - web apis: MDN. Web APIs | MDN. (n.d.). Retrieved May 2022, from https://developer.mozilla.org/en-US/docs/Web/API/Element/classList 
+* Display - CSS: Cascading style sheets: MDN. CSS: Cascading Style Sheets | MDN. (n.d.). Retrieved May 2022, from https://developer.mozilla.org/en-US/docs/Web/CSS/display 
+* JavaScript classlist - javatpoint. www.javatpoint.com. (n.d.). Retrieved May 2022, from https://www.javatpoint.com/javascript-classlist 
+* EventTarget.removeEventListener() - web apis: MDN. Web APIs | MDN. (n.d.). Retrieved May 2022, from https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/removeEventListener 
+* EventTarget.addEventListener() - web apis: MDN. Web APIs | MDN. (n.d.). Retrieved May 2022, from https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener 
 
 
 

@@ -66,4 +66,4 @@ Var x = 100;
 ```
 
 #### Resources
-* https://www.youtube.com/watch?v=Je5w18nn-e8&list=PLu8EoSxDXHP7v7K5nZSMo9XWidbJ_Bns3&index=1&ab_channel=WesBos  
+* wesbos. (2016, March 4). Mastering markdown - series trailer. YouTube. Retrieved May 2022, from https://www.youtube.com/watch?v=Je5w18nn-e8&amp;list=PLu8EoSxDXHP7v7K5nZSMo9XWidbJ_Bns3&amp;index=1&amp;ab_channel=WesBos 

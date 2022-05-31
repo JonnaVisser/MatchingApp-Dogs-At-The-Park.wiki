@@ -237,9 +237,9 @@ polygon.bindPopup("Ga naar Westerpark")
 ---
 
 #### Resources
-* https://developer.mozilla.org/en-US/docs/Web/API/Geolocation_API
-* https://leafletjs.com/
-* https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Client-side_web_APIs/Introduction
-* https://github.com/public-apis/public-apis
-* https://leafletjs.com/examples/quick-start/
-* https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener
+* Geolocation API - web apis: MDN. Web APIs | MDN. (n.d.). Retrieved May 2022, from https://developer.mozilla.org/en-US/docs/Web/API/Geolocation_API 
+* An open-source JavaScript library for interactive maps. Leaflet. (n.d.). Retrieved May 2022, from https://leafletjs.com/ 
+* Introduction to web apis - learn web development: MDN. Learn web development | MDN. (n.d.). Retrieved May 2022, from https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Client-side_web_APIs/Introduction 
+* Public-Apis. (n.d.). Public-apis/public-apis: A collective list of Free Apis. GitHub. Retrieved May 2022, from https://github.com/public-apis/public-apis 
+* Quick start guide - leaflet - A JavaScript library for interactive maps. Leaflet. (n.d.). Retrieved May 2022, from https://leafletjs.com/examples/quick-start/ 
+* EventTarget.addEventListener() - web apis: MDN. Web APIs | MDN. (n.d.). Retrieved May 2022, from https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener 

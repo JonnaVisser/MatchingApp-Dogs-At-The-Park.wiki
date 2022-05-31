@@ -32,12 +32,12 @@ I made two folders to make some structure. A public folder containing all static
 ---
 
 #### Resources
-* https://ejs.co/#install
-* https://pugjs.org/api/getting-started.html
-* https://handlebarsjs.com/
-* https://stackoverflow.com/questions/8216918/can-i-use-conditional-statements-with-ejs-templates-in-jmvc
-* https://www.raddy.dev/blog/nodejs-express-layouts-and-partials/
-* https://www.youtube.com/watch?v=lYVKbAn5Od0&list=PL-oyFSB1BovJdlWJV1-0IK5C_SI4JLA9W&index=2&ab_channel=Raddy
-* https://raddy.dev/blog/nodejs-setup-with-html-css-js-ejs/
-* https://www.youtube.com/watch?v=A01KtJTv1oc&ab_channel=Raddy
-* https://www.youtube.com/watch?v=VM-2xSaDxJc&ab_channel=NoobCoder
+* EJS. (n.d.). Retrieved May 2022, from https://ejs.co/#install 
+* Getting started. Pug. (n.d.). Retrieved May 2022, from https://pugjs.org/api/getting-started.html 
+* Handlebars. (n.d.). Retrieved May 2022, from https://handlebarsjs.com/ 
+* Regis ZalemanRegis Zaleman 3, StanleyZhengStanleyZheng 3, JbirdJbird  2, Om Prakash SharmaOm Prakash Sharma                    1, Kristóf AczélKristóf Aczél 23722 silver badges33 bronze badges, pzrqpzrq1, Achintha IsuruAchintha Isuru                    1, xetryDcoderxetryDcoder 12511 silver badge77 bronze badges, &amp; Shahidullah Muffakir Shahidullah Muffakir                    1122 bronze badges. (1959, July 1). Can I use conditional statements with EJS templates (in JMVC)? Stack Overflow. Retrieved May 2022, from https://stackoverflow.com/questions/8216918/can-i-use-conditional-statements-with-ejs-templates-in-jmvc 
+* NodeJs Express EJS layouts and partials - raddy. (n.d.). Retrieved May 3, 2022, from https://www.raddy.dev/blog/nodejs-express-layouts-and-partials/ 
+* YouTube. (2020, August 20). Node.js express EJS layouts and partials tutorial. YouTube. Retrieved May 2022, from https://www.youtube.com/watch?v=lYVKbAn5Od0&amp;list=PL-oyFSB1BovJdlWJV1-0IK5C_SI4JLA9W&amp;index=2&amp;ab_channel=Raddy 
+* NodeJS setup with Express, HTML, CSS, JS &amp; Ejs - Raddy. (n.d.). Retrieved May 2022, from https://www.raddy.dev/blog/nodejs-setup-with-html-css-js-ejs/ 
+* YouTube. (2020, June 12). Node.js setup using Express, HTML, CSS, JS &amp; EJS for Beginners. YouTube. Retrieved May 2022, from https://www.youtube.com/watch?v=A01KtJTv1oc&amp;ab_channel=Raddy 
+* YouTube. (2018, October 27). NodeJS for beginners: Getting started with EJS templates with Express. YouTube. Retrieved May 2022, from https://www.youtube.com/watch?v=VM-2xSaDxJc&amp;ab_channel=NoobCoder 

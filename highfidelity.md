@@ -25,5 +25,5 @@ When you look at the result there are some differences I made. The way I show th
 ---
 
 #### Resources
-* https://fonts.google.com/specimen/Quicksand?query=qui#standard-styles
-* https://fonts.google.com/specimen/Bentham?query=bentham#standard-styles
+* Google. (n.d.). Google fonts. Retrieved May 2022, from https://fonts.google.com/specimen/Quicksand?query=qui#standard-styles 
+* Google. (n.d.). Google fonts. Retrieved May 2022, from https://fonts.google.com/specimen/Bentham?query=bentham#standard-styles 

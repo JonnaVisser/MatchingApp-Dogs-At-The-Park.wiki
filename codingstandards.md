@@ -26,5 +26,5 @@ The comments in my code have three functions. The first one is to give a particu
 ---
 
 #### Resources
-* https://code.visualstudio.com/docs/editor/codebasics
-* https://stackoverflow.com/questions/29180611/how-can-i-comment-the-ejs-code-js-node-without-getting-an-error
+* Microsoft. (2021, November 3). Basic editing in visual studio code. RSS. Retrieved May 2022, from https://code.visualstudio.com/docs/editor/codebasics 
+* ToumiToumi 2, Kas ElvirovKas Elvirov 6, Quang VanQuang Van 10.7k1212 gold badges5252 silver badges5959 bronze badges, A.BA.B  19k33 gold badges3131 silver badges6464 bronze badges, Abhishek GautamAbhishek Gautam  1, Liam KernighanLiam Kernighan 1, &amp; RonenRonen  1. (1962, November 1). How can I comment the EJS code (JS node) without getting an error. Stack Overflow. Retrieved May 2022, from https://stackoverflow.com/questions/29180611/how-can-i-comment-the-ejs-code-js-node-without-getting-an-error  

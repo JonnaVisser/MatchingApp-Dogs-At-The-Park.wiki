@@ -5,5 +5,5 @@ New-Item -Path "C:\Users\Jonna\Documents" -Name "logfiles" -ItemType "directory"
 Cd .. = going back in folders.
 
 #### Resources
-* https://www.comparitech.com/net-admin/powershell-cheat-sheet/ 
-* https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.management/new-item?view=powershell-7.2 
+* Keary, T. (2022, March 31). Windows powershell commands cheat sheet (PDF), Tips &amp; Lists. Comparitech. Retrieved May 31, 2022, from https://www.comparitech.com/net-admin/powershell-cheat-sheet/ 
+* Sdwheeler. (n.d.). New-item (microsoft.powershell.management) - powershell. (Microsoft.PowerShell.Management) - PowerShell | Microsoft Docs. Retrieved May 2022, from https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.management/new-item?view=powershell-7.2 

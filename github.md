@@ -30,8 +30,8 @@ When a project is open source, that means anybody is free to use, study, modify,
 ---
 
 #### Resources
-* https://opensource.guide/starting-a-project/
-* https://docs.github.com/en/get-started/quickstart/github-flow
-* https://docs.github.com/en/get-started/quickstart/hello-world
-* https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes#creating-your-wiki
+* Starting an open source project. Open Source Guides. (2022, May 23). Retrieved May 2022, from https://opensource.guide/starting-a-project/ 
+* GitHub flow. GitHub Docs. (n.d.). Retrieved May 2022, from https://docs.github.com/en/get-started/quickstart/github-flow 
+* Hello world. GitHub Docs. (n.d.). Retrieved May 2022, from https://docs.github.com/en/get-started/quickstart/hello-world 
+* About readmes. GitHub Docs. (n.d.). Retrieved May 2022, from https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes#creating-your-wiki 
 
