@@ -27,6 +27,8 @@ A README should contain only the necessary information for developers to get sta
 ## Open source
 When a project is open source, that means anybody is free to use, study, modify, and distribute your project for any purpose. These permissions are enforced through an open-source license.
 
+---
+
 #### Resources
 * https://opensource.guide/starting-a-project/
 * https://docs.github.com/en/get-started/quickstart/github-flow

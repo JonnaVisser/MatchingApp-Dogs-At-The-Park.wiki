@@ -10,11 +10,11 @@
 ## Configuration
 * [Version Control  :space_invader:](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/versioncontrol)
 * [Git  :file_folder:](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/git)
-* [GitHub](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/github)
-* [Terminal](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/terminal)
-* [Markdown](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/markdown)
-* [linters](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/linters)
-* [Heroku](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/heroku)
+* [GitHub   :octocat:](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/github)
+* [Terminal  :computer:](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/terminal)
+* [Markdown  :black_nib:](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/markdown)
+* [linters :ribbon:](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/linters)
+* [Heroku    :partly_sunny:](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/heroku)
   
 ## Server-side
 * [Templating Engine  :paperclips:](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/templating)
@@ -25,4 +25,4 @@
 * [API  :world_map:](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/api)
   
 ## Meta
-* [Feedback](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/feedback)
+* [Feedback :construction_worker:](https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/wiki/feedback)
