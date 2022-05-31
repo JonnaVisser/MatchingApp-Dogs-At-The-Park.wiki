@@ -2,24 +2,28 @@
 After making a high-fidelity in Adobe XD I turn my idea into code. 
 
 ## HTML
-I made 7 HTML pages for my idea. This is 1 index page, 1 'overzicht'page and 5 detail pages. 
+I made 7 HTML pages for my idea. This is 1 index page, 1 'overzicht'page and 5 detail pages.
 
-*To see the full pages go to:https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/tree/main/public/html*
+*see here my HTML pages:https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/tree/main/public/html*
 
-<img src="./Photos/indexhtml.jpg" width="200">
-<img src="./Photos/overzichthtml.jpg" width="200">
-<img src="./Photos/detailhtml.jpg" width="200">
+In the proces I made these HTML pages dynamic with EJS. So this HTML pages are just the first examples of my idea. 
+*Find my dynamic EJS pages here:https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/tree/main/views*
 
 ## CSS
-This is my CSS for the my idea:
+In my CSS code I added comments who tell you which part of the web application is styled there. The parts you can find in my CSS are:
+* ALGEMEEN
+* HEADER
+* FOOTER
+* BUTTONS
+* LIST AVAILABLE DOGS BUDDIES
+* INDEX PAGE
+* DROPDOWN
+* FORMULIER
+* DETAILPAGES
+* PROGRESSIVE ENHANCEMENT
 
-*To see the full style.css go to:https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/blob/main/public/css/style.css*
 
-<img src="./Photos/css1.jpg" width="200">
-<img src="./Photos/css2.jpg" width="200">
-<img src="./Photos/css3.jpg" width="200">
-<img src="./Photos/css4.jpg" width="200">
-<img src="./Photos/css5.jpg" width="200">
+*see here my style.css for Matchingapp dogs at the park:https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/blob/main/public/css/style.css*
 
 ## The Result
 After puting my idea in code this is the result for my feature:
