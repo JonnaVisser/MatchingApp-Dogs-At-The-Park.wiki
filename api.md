@@ -14,7 +14,7 @@ The web API that I used is the Geolocation API. The Geolocation API allows the u
 <img src="./Photos/geolocation-block.jpg" width="500">
 
 ### The Code
-*You can find the code in map.js:https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/blob/main/public/js/map.js*
+*You can find the code in map.js:https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/blob/main/public/js/map.js*<br>
 This is the code I used to make this happen. With the function `navigator.geolocation.geCurrentPosition` I asked the client to share their location. If the client allows that the `userCoords = [position.coords.latitude, position.coords.longitude];`is used.With this code the coordinates of the client will be shared. After allowing I start the function `redrawMap`. This function I will explain later with the public API. If the client chooses to block their location, they will get a pop-up with "You've denied access to your location. Don't worry, that's ok! ;) just choose a location from the dropdown instead :)" after that the function `disableMap` will start. Also, this function I will explain later. The last two rules of code I also used and explained in my Progressive Enhancement. So, for this event I did the same and make sure that the event listeners move on each reload to prevent multi-trigger behavior.
 ```js
 function getUserLocationAndSetMap()
@@ -48,7 +48,7 @@ For my Public API I decided to use Leaflet. With this API I can make a map. Leaf
 <img src="./Photos/geolocation-allow.jpg" width="500">
 
 ### The Code
-*You can find the code in map.js:https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/blob/main/public/js/map.js*
+*You can find the code in map.js:https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/blob/main/public/js/map.js*<br>
 #### HTML
 After I put the stylesheet and the script from leaflet in my head section, I put a <div> in my index.ejs on the place where I want my map. 
 ```html

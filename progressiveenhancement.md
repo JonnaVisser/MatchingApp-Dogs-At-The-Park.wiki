@@ -12,7 +12,7 @@ In my feature I will focus on location. That's why I chose to do a map as a prog
 <img src="./Photos/javascript-off.jpg" width="500">
 
 ## The Code
-*You can find the code in pe.js:https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/blob/main/public/js/pe.js*
+*You can find the code in pe.js:https://github.com/JonnaVisser/MatchingApp-Dogs-At-The-Park/blob/main/public/js/pe.js*<br>
 To make it happen that the map is visible when JavaScript is working, and that the dropdown is visible when JavaScript is not working I used the following code:
 
 ### HTML
